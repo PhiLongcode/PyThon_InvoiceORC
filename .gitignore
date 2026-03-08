@@ -1,0 +1,168 @@
+# ============================================================
+#  Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+pytest.ini
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ============================================================
+#  Môi trường & Cấu hình bí mật
+# ============================================================
+.env
+.env.*
+*.env
+config.local.py
+
+# Google Cloud Service Account Keys (QUAN TRỌNG - không commit lên git!)
+*.json
+!package.json
+!package-lock.json
+
+# ============================================================
+#  Cơ sở dữ liệu
+# ============================================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# ============================================================
+#  Output / Xuất file
+# ============================================================
+*.xlsx
+*.xls
+*.csv
+*.pdf
+uploads/
+output/
+exports/
+temp/
+tmp/
+
+# Log files
+*.log
+logs/
+*.txt
+!requirements.txt
+!README.txt
+
+# ============================================================
+#  Release / Build artifacts
+# ============================================================
+Release-*/
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ============================================================
+#  IDE & Editor
+# ============================================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# ============================================================
+#  Hệ điều hành
+# ============================================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ============================================================
+#  Flask / Web
+# ============================================================
+instance/
+.webassets-cache
+flask_session/
+
+# ============================================================
+#  Jupyter Notebook
+# ============================================================
+.ipynb_checkpoints
+*.ipynb
+
+# ============================================================
+#  OCR / Tesseract
+# ============================================================
+tessdata/
