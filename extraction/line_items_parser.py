@@ -17,7 +17,7 @@ def extract_line_items(text):
         if match:
             desc = match.group(1).strip()
             # Ignore if length is too short or it's clearly a footer row like "Tổng cộng"
-            if len(desc) < 3 or re.search(r"(tổng|total|thuế|vat)", desc, re.I):
+            if len(desc) < 3 or re.search(r"(tổng|total|thuế|vat)", desc, re.I): 
                 continue
                 
             qty = match.group(2)
